@@ -1,0 +1,873 @@
+INFORME DE INVESTIGACIÓN PARA DISEÑO WEB
+Florecerfloristas — Camino Estación, 4, Cehegín (Murcia) 30430
+
+NOTA METODOLÓGICA IMPORTANTE (actualizada con datos
+reales de Facebook)
+La investigación pública inicial no encontró ficha de Google, web propia ni acceso
+automatizado al enlace de Facebook facilitado. El cliente ha aportado posteriormente una
+captura de pantalla del perfil real de Facebook, lo que permite sustituir varias hipótesis por
+datos confirmados de primera mano:
+Datos reales confirmados (Facebook, @florecerfloristas):
+Nombre de página: florecerfloristas · Categoría: Producto/servicio.
+Bio/descripción literal: “decoración floral” — más cercana a un posicionamiento de
+diseño/decoración floral que a “tienda de flores” genérica.
+Dirección indicada en la ficha: Calle Estación, 4, Cehegín, España, 30430 (el cliente
+nos había dado “Camino Estación” — hay que unificar el nombre exacto de la vía antes de
+publicar nada, ver sección 12).
+Teléfono: 686 68 52 02.
+Email de contacto: anarosi2010@gmail.com (posible pista del nombre de la propietaria:
+“Ana” + “Rosi” — a confirmar).
+Mensajería: Messenger florecerfloristas.
+101 seguidores, 0 seguidos, 6 publicaciones.
+Valoración: “Not yet rated” — 0 reseñas. Confirma de forma oficial lo que ya
+sospechábamos: ninguna prueba social pública todavía.
+Primera publicación visible: 31 de mayo — la página tiene apenas un par de semanas de
+actividad real. Es, con toda probabilidad, un negocio recién abierto o en fase de
+lanzamiento.
+Imagen de portada y foto de perfil: una mujer (aparentemente la propietaria/florista)
+
+montando a mano un ramo con lirios, flores rosas y blancas, en lo que parece el propio
+local — estética artesanal, cercana y real, nada de stock genérico.
+Seguido/interactuado por perfiles con nombres locales (Toni Guillén Abril, Lola Fernández
+Andújar, Paco García) — coherente con un arranque basado en la red de contactos del
+pueblo, típico de una apertura reciente.
+Lectura estratégica: esto confirma con datos reales (no solo por ausencia de indexación)
+que Florecerfloristas es un negocio en fase de lanzamiento, sin reseñas, sin Google
+Business y sin web, llevado aparentemente por una mujer con un perfil artesanal y muy de
+trato personal. Esto refuerza aún más la oportunidad ya señalada: la web y la ficha de Google
+deben construirse desde cero pero sin competir contra un historial digital previo que
+limpiar, lo cual es una ventaja para el lanzamiento (cero reputación negativa que gestionar,
+lienzo en blanco).
+El resto del contenido sobre catálogo de producto, especialidades exactas y operativa sigue
+basándose en hipótesis razonadas del sector, ahora matizadas por el foco en “decoración
+floral” detectado en la bio. La sección 12 recoge qué falta por confirmar.
+
+1. RESUMEN DEL NEGOCIO
+Qué hace exactamente: Florecerfloristas es una floristería de proximidad recién lanzada en
+Cehegín. Su propia bio de Facebook la define como “decoración floral”, lo que sugiere un
+posicionamiento centrado en el diseño y la composición floral (ramos a medida, decoración
+de eventos) más que en una tienda de paso de flor suelta. Combina, con toda probabilidad,
+venta directa en local, pedido por teléfono/WhatsApp/Messenger y entrega en el municipio y
+pedanías cercanas.
+Productos y servicios esperables en este tipo de negocio:
+Ramos de flor natural para regalo (cumpleaños, aniversarios, “porque sí”).
+Ramos y decoración de boda (ramo de novia, centros de mesa, arcos, ramilletes).
+Arreglos y coronas funerarias para tanatorios de Cehegín y comarca.
+Centros florales para comuniones, bautizos, San Valentín, Día de la Madre.
+Plantas de interior y exterior, y posiblemente jardinería básica.
+Detalles complementarios (peluches, globos, bombones, cestas).
+Entrega a domicilio en Cehegín y pedanías (Campillo, Canara, Burete, etc.).
+Pedidos urgentes / mismo día.
+
+Cómo gana dinero: venta directa con margen sobre flor cortada y mano de obra de diseño
+floral; el ticket medio sube notablemente en bodas y eventos corporativos frente a la venta de
+ramo suelto; las fechas clave (San Valentín, Día de la Madre, Navidad, Difuntos) concentran
+un porcentaje alto de la facturación anual, como en todo el sector.
+Problemas que resuelve:
+Falta de tiempo o conocimiento para elegir un regalo floral adecuado.
+Necesidad de expresar una emoción (amor, gratitud, condolencia) de forma física y
+cuidada.
+Urgencia: “lo necesito para hoy” o “me he olvidado de la fecha”.
+Decoración profesional de momentos irrepetibles (boda) o dolorosos (funeral), donde el
+cliente no quiere errores.
+Ventajas competitivas potenciales (a confirmar/explotar):
+Nombre de marca con fuerte carga emocional positiva: “Florecer” evoca vida,
+crecimiento, renacimiento — ideal para un relato de marca memorable frente a nombres
+más genéricos de la competencia.
+Ubicación en Camino Estación, junto a la Vía Verde del Noroeste (antigua vía del tren),
+una zona con tránsito de senderistas/cicloturistas y más fácil de aparcar que el casco
+histórico-comercial (Gran Vía, Begastri, Jesús Hernández), donde se concentran el resto
+de floristerías.
+Ser, potencialmente, la única floristería de Cehegín con una web profesional, ficha de
+Google optimizada y estrategia de contenidos — una ventaja competitiva real y verificada
+en esta investigación (ver sección 3).
+
+2. PERFIL DE CLIENTE IDEAL
+Público objetivo y segmentos
+Segmento
+
+Edad aprox.
+
+Particular
+
+30-65 años,
+
+(regalo
+
+mayoría
+
+puntual)
+
+mujeres
+
+Frecuencia
+
+Esporádica
+
+Ticket medio
+
+Disparador de compra
+
+Bajo-medio
+
+Cumpleaños,
+
+(15-40 €)
+
+aniversario, “detalle”
+
+Pareja en
+preparación de
+
+25-40 años
+
+Única
+
+Alto (300-
+
+Fecha de boda fijada
+
+boda
+
+(proyecto)
+
+1.500 €+)
+
+Familia en
+
+Todas las
+
+Urgente y
+
+Medio-alto
+
+Fallecimiento,
+
+duelo
+
+edades
+
+puntual
+
+(40-150 €)
+
+necesidad inmediata
+
+Medio
+
+Decoración recepción,
+
+(suscripción o
+
+eventos, regalos a
+
+por evento)
+
+clientes
+
+Empresa /
+comercio local
+
+—
+
+Vecino/a
+habitual de
+
+35-70 años
+
+pueblo
+Turista/visitante
+Vía Verde
+
+25-55 años
+
+Recurrente
+
+Recurrente
+baja
+Ocasional,
+oportunista
+
+Bajo (10-25 €)
+
+Bajo
+
+Domingo, visita a
+alguien, costumbre
+Pasaba por la zona,
+escaparate atractivo
+
+Nivel adquisitivo
+Cehegín es un municipio de tamaño medio-pequeño (en torno a 14.500-16.000 habitantes)
+con una economía apoyada en agricultura, mármol y servicios. El nivel adquisitivo medio del
+cliente tipo de floristería de pueblo es medio-medio/bajo, sensible al precio pero dispuesto a
+pagar más en fechas u ocasiones emocionalmente importantes (boda, funeral, Día de la
+Madre).
+
+Necesidades
+Que el resultado se parezca a lo prometido/mostrado en foto.
+Precio claro antes de comprometerse.
+Posibilidad de pedir por WhatsApp sin tener que ir a la tienda.
+Entrega puntual, especialmente en funerales (horario del tanatorio) y bodas (horario de la
+ceremonia).
+
+Miedos
+“Que llegue tarde y quede mal.”
+“Que no se parezca a la foto que vi.”
+“Que me cobren más de lo que esperaba sin avisar.”
+En el caso de duelo: miedo a no saber qué pedir, a equivocarse con el tipo de
+corona/mensaje, a tener que gestionarlo todo con prisa y bajo presión emocional.
+
+Motivaciones de compra
+Expresar afecto, cumplir un compromiso social (boda de un familiar, pésame), aliviar la culpa
+de “no haberme acordado antes”, embellecer un momento (boda, comunión), o simplemente
+un impulso emocional positivo.
+
+Preguntas frecuentes del cliente tipo
+¿Cuánto cuesta un ramo de [tamaño/tipo]?
+¿Hacéis entrega a domicilio en Cehegín? ¿Y en las pedanías?
+¿Podéis tenerlo listo para hoy/esta tarde?
+¿Puedo pagar con tarjeta o Bizum?
+¿Hacéis arreglos para tanatorio? ¿Cuánto tardáis?
+¿Hacéis el ramo de novia y la decoración completa de la boda?
+¿Tenéis plantas, no solo flor cortada?
+¿Cuál es el horario? ¿Abrís los domingos?
+
+3. ANÁLISIS DE LA COMPETENCIA
+Competidores locales directos (datos reales verificados)
+Floristería
+
+Dirección
+
+Valoración
+
+Nº
+
+Fortalezas
+
+Debilidades
+
+Google
+
+reseñas
+
+observadas
+
+observadas
+
+Tiene web
+
+Fiorella
+
+C. Gran
+
+Floristas
+
+Vía, 26
+
+4,5
+
+14
+
+propia y
+
+Una reseña grave
+
+WhatsApp;
+
+sobre mal trato en
+
+especializada
+
+una
+
+en bodas;
+
+devolución/garantía;
+
+reseñas hablan
+
+precio percibido
+
+de elegancia y
+
+como algo alto
+
+profesionalidad
+Precio
+percibido
+como bueno;
+C. Jesús
+Floristería
+
+Hernández,
+
+atención
+3,3
+
+9
+
+personal
+
+Reseñas claramente
+divididas (“muy mal
+trato” vs
+“perfecto”);
+
+Valera
+
+3
+
+valorada
+
+inconsistencia en la
+
+(“Pepe”);
+
+experiencia
+
+WhatsApp
+activo
+
+Reputación online
+Andrea
+Floristas
+
+prácticamente
+
+C.
+Begastri,
+
+1,0
+
+1
+
+—
+
+23
+
+inexistente o
+negativa; sin
+presencia digital
+relevante
+
+Distribuciones
+Flor de Vida
+
+Ceheflor
+
+C. del
+Campillo,
+
+Presencia digital
+3,0
+
+1
+
+—
+
+15
+Cehegín
+(pedanía)
+
+mínima, casi sin
+reseñas
+
+Sin datos
+
+Floristería
+
+Ctra.
+
+Sin datos
+
+Galya
+
+Murcia, 41
+
+en Google
+
+0
+
+—
+Listada en
+
+—
+
+directorios
+genéricos
+
+Sin presencia digital
+prácticamente
+Sin ficha de
+reseñas, sin web
+
+Muy bien
+valorada, pero
+C.
+Cruz Flor
+
+Zapateros,
+
+4,8
+
+13
+
+4
+
+opera como
+
+No es competencia
+
+mayorista de
+
+directa en venta
+
+flor, no como
+
+minorista, sí en
+
+floristería de
+
+suministro
+
+venta directa al
+público
+Es principalmente
+tienda de
+regalos/librería con
+El Jardín de
+
+C. Carmen
+
+los Aromas
+
+Conde
+
+5,0
+
+17
+
+Excelente
+
+flor como parte del
+
+reputación,
+
+surtido, no
+
+trato cercano
+
+floristería
+especializada —
+competencia
+indirecta
+
+Competidores online (red nacional que “intercepta” la demanda local)
+Interflora.es — tiene página específica “Floristerías en Cehegín” optimizada en Google,
+
+capturando búsquedas como “enviar flores a domicilio Cehegín” y derivando el pedido a
+una red de floristerías asociadas (no necesariamente las locales).
+Vanityflor.es y FloresNuevas.com — plataformas de flores a domicilio con páginas
+dedicadas a “floristería Cehegín 30430”, posicionadas en Google por delante de muchas
+floristerías físicas del pueblo.
+FloresFrescas.com / Floristeriastop.com — directorios que agregan reseñas y datos de
+las floristerías locales y se posicionan en búsquedas tipo “floristería Cehegín opiniones”,
+quedándose con parte del tráfico de búsqueda que debería llegar directamente al
+negocio.
+Lectura clave: ninguna floristería física de Cehegín tiene actualmente una web propia
+robusta, optimizada en SEO local y con contenido de blog. Esto significa que, hoy, quien
+gana las búsquedas en Google no son las floristerías del pueblo, sino intermediarios
+nacionales. Es la oportunidad número uno para Florecerfloristas.
+
+Oportunidades de diferenciación para Florecerfloristas
+1. Ser la primera floristería de Cehegín con web profesional + SEO local bien trabajado →
+capturar tráfico que hoy se va a Interflora/Vanityflor.
+2. Construir reputación online activa y gestionada desde el día uno (pedir reseñas,
+responder a todas) en un sector local donde la reputación es muy desigual (de 1,0 a 5,0
+estrellas).
+3. Posicionar la marca en un relato emocional claro (“Florecer”) frente a nombres más
+funcionales de la competencia.
+4. Aprovechar la ubicación junto a la Vía Verde para captar también público de paso
+(senderismo, cicloturismo, turismo rural) que ninguna otra floristería del centro puede
+capturar igual.
+5. Diferenciarse en consistencia de servicio: varias reseñas de competidores mencionan
+experiencias irregulares; un mensaje de “garantía de satisfacción” y fotos reales de cada
+encargo entregado puede ser un argumento de venta fuerte.
+
+4. PROPUESTA DE ESTRUCTURA WEB
+Página
+Inicio
+
+Por qué es necesaria
+Primera impresión, propuesta de valor, acceso rápido a
+categorías y contacto/WhatsApp
+
+Catálogo / Productos
+(Ramos, Plantas, Centros,
+Funerarias, Bodas)
+Bodas y Eventos
+
+Servicio funerario / Tanatorio
+
+Es la página que más tráfico de búsqueda captará;
+estructura por ocasión facilita el SEO y la navegación
+
+Servicio de mayor ticket medio; merece página propia con
+galería y formulario de presupuesto
+Búsqueda urgente y sensible; necesita su propia página con
+tono adecuado y proceso claro de pedido rápido
+Genera confianza; humaniza la marca, especialmente útil en
+
+Sobre Nosotros
+
+un negocio de pueblo donde el trato personal es el factor
+diferencial
+
+Galería / Casos reales
+
+Blog
+
+Preguntas Frecuentes (FAQ)
+
+Contacto
+
+Sustituye a “casos de éxito” en este sector: fotos reales de
+ramos, bodas y eventos entregados
+Motor de SEO a medio plazo; responde preguntas de
+búsqueda y posiciona por palabras clave long-tail
+Reduce fricción y llamadas innecesarias; mejora también el
+SEO (fragmentos destacados de Google)
+Mapa, teléfono, WhatsApp, horario, formulario —
+imprescindible para conversión local
+
+5. CONTENIDO DE CADA PÁGINA
+Inicio
+Objetivo: transmitir en 5 segundos qué es, dónde está y cómo contactar; dirigir al
+catálogo o a WhatsApp.
+Secciones: cabecera con imagen real de un ramo + CTA; bloque “por qué elegirnos” (3-4
+argumentos); categorías destacadas (Ramos, Bodas, Funerarias, Plantas); reseñas de
+Google integradas; mapa y horario; bloque de blog reciente.
+CTA: “Pide tu ramo por WhatsApp” / “Ver catálogo”.
+
+Catálogo / Productos
+Objetivo: que el usuario encuentre y solicite el producto adecuado a su ocasión.
+Secciones: filtro por ocasión y precio; fichas de producto con foto, descripción breve,
+precio orientativo, botón de pedido.
+
+CTA: “Pedir este ramo” / “Consultar disponibilidad”.
+
+Bodas y Eventos
+Objetivo: captar leads de boda con mayor ticket medio.
+Secciones: galería de bodas reales; proceso de trabajo (consulta → propuesta → prueba
+→ entrega); formulario de presupuesto con fecha y nº invitados.
+CTA: “Solicita tu presupuesto de boda sin compromiso”.
+
+Servicio funerario
+Objetivo: dar respuesta rápida y respetuosa a una necesidad urgente.
+Secciones: explicación breve y sobria del servicio; tipos de arreglo (corona, centro,
+ramo); aviso de plazos de entrega a tanatorios de la zona; teléfono directo destacado.
+CTA: “Llamar ahora” / “Pedido urgente por WhatsApp”.
+
+Sobre Nosotros
+Objetivo: generar cercanía y confianza.
+Secciones: historia del negocio (a redactar con el cliente), fotos del equipo y del local,
+valores (cercanía, frescura, artesanía).
+CTA: “Conócenos en la tienda” / enlace a ubicación.
+
+Galería
+Objetivo: prueba social visual.
+Secciones: mosaico de fotos reales organizadas por categoría (bodas, ramos, funerarias,
+plantas).
+CTA: “Quiero algo así para mi ocasión”.
+
+Blog
+Objetivo: SEO y posicionamiento como expertos.
+Secciones: listado de artículos con imagen destacada; categorías (cuidados, ocasiones,
+tendencias).
+CTA: “Suscríbete para no perderte nuestras novedades” (si hay newsletter).
+
+FAQ
+
+Objetivo: resolver dudas comunes y reforzar SEO con fragmentos destacados.
+Secciones: acordeón de preguntas-respuesta agrupadas por tema (pedidos, entrega,
+pago, funerarias, bodas).
+CTA: “¿No encuentras tu respuesta? Escríbenos por WhatsApp”.
+
+Contacto
+Objetivo: facilitar el contacto por el canal que prefiera el usuario.
+Secciones: mapa de Google con la ubicación exacta en Camino Estación 4; teléfono,
+WhatsApp y email; horario; formulario simple.
+CTA: “Llamar” / “WhatsApp” / “Enviar mensaje”.
+
+6. COPYWRITING — EJEMPLOS REALES
+Titulares (Inicio)
+“Flores que dicen lo que las palabras no alcanzan.”
+“Florecerfloristas: tu floristería de confianza en Cehegín.”
+“Cada ramo, una historia. Cada flor, un momento.”
+
+Subtítulos
+“Ramos, plantas y arreglos florales hechos a mano, con entrega en Cehegín y
+alrededores.”
+“Para regalar, para celebrar, para acompañar. Estamos cerca, en Camino Estación, 4.”
+
+CTA (llamadas a la acción)
+“Pide tu ramo por WhatsApp”
+“Ver catálogo de flores”
+“Solicita presupuesto para tu boda”
+“Pedido urgente — Llamar ahora”
+“Reserva tu ramo para hoy mismo”
+
+Mensajes de confianza
+
+“Flores frescas, recogidas y montadas el mismo día de tu pedido.”
+“Lo que ves es lo que recibes: cuidamos cada detalle para que el resultado sea fiel a lo
+prometido.”
+“Más de [X] años acompañando los momentos importantes de las familias de Cehegín.”
+(dato a confirmar con el cliente)
+“Entrega puntual, también en encargos urgentes para tanatorio.”
+
+Argumentos de venta
+“Trabajamos con flor de temporada para que tu ramo esté siempre en su mejor momento.”
+“Te asesoramos sin compromiso: cuéntanos la ocasión y te proponemos la mejor opción
+para tu presupuesto.”
+“Servicio completo para bodas: desde el ramo de novia hasta la decoración de la
+ceremonia y el banquete.”
+
+Textos para formularios
+Campo nombre: “¿Cómo te llamas?”
+Campo teléfono: “Tu teléfono (te confirmaremos el pedido por WhatsApp)”
+Campo ocasión: “¿Para qué ocasión es? (cumpleaños, boda, funeral, otro)”
+Campo mensaje: “Cuéntanos qué tienes en mente (presupuesto, colores, fecha de
+entrega)”
+Botón de envío: “Enviar y que me llamen” / “Solicitar presupuesto”
+
+7. SEO LOCAL
+Palabras clave principales
+floristería Cehegín · flores a domicilio Cehegín · floristería Camino Estación Cehegín · ramos
+de flores Cehegín · enviar flores Cehegín · floristería 30430
+
+Palabras clave secundarias
+flores para bodas Cehegín · coronas funerarias Cehegín · centros de mesa boda Murcia
+noroeste · ramo de novia Cehegín · plantas de interior Cehegín · regalos con flores Cehegín ·
+flores Día de la Madre Cehegín · flores San Valentín Cehegín
+
+Búsquedas locales relevantes
+“floristería cerca de mí Cehegín” · “floristería abierta ahora Cehegín” · “flores urgentes
+Cehegín” · “floristería teléfono Cehegín” · “mejor floristería Cehegín”
+
+Preguntas frecuentes que buscan los usuarios (oportunidad de blog/FAQ)
+¿Cuánto cuesta un ramo de flores?
+¿Cuánto dura un ramo de flores natural?
+¿Qué flores se regalan en un funeral?
+¿Qué diferencia hay entre un centro de mesa y un ramo?
+¿Cómo conservar las flores más tiempo?
+¿Qué flores no dan alergia?
+¿Qué flores regalar según la ocasión?
+
+Ideas de artículos para el blog
+1. “Qué flores regalar en cada ocasión: guía completa.”
+2. “Cómo conservar tu ramo de flores frescas más tiempo: 7 trucos.”
+3. “Flores de temporada en la Región de Murcia: calendario práctico.”
+4. “Tendencias en ramos de novia para 2026.”
+5. “El significado de las flores según su color: guía de regalo.”
+6. “Cómo elegir un arreglo floral para un funeral con respeto y sensibilidad.”
+7. “5 errores frecuentes al comprar un ramo de flores (y cómo evitarlos).”
+8. “Las mejores flores para regalar el Día de la Madre.”
+9. “Plantas de interior fáciles de cuidar para regalar.”
+10. “Cómo organizar la decoración floral de tu boda paso a paso.”
+
+8. IDENTIDAD VISUAL
+Estilo recomendado: natural, cálido y artesanal, con un punto de elegancia romántica
+que conecte con el nombre “Florecer” (vida, crecimiento, renovación). Evitar el aspecto
+“stock genérico” que tienen casi todas las webs del sector.
+
+Colores sugeridos: verde sálvia, rosa empolvado/terracota suave y blanco crema como
+base, con un acento cálido (mostaza o burdeos) para CTAs. Evitar colores fríos o muy
+saturados que transmitan artificialidad.
+Tipografía recomendada: una serif elegante y ligera para titulares (estilo Playfair Display
+o Cormorant) combinada con una sans-serif limpia y muy legible para texto (estilo
+Poppins, Lato o Work Sans).
+Tipo de imágenes: fotografía real de producto propio (no stock), del local en
+Calle/Camino Estación, del equipo trabajando, de entregas y de bodas/eventos reales
+realizados. Buena noticia confirmada: la propia foto de portada de su Facebook ya
+muestra exactamente este estilo — la florista montando a mano un ramo de lirios — así
+que el material gráfico real ya existe y solo hay que ampliarlo, no crearlo desde cero. La
+autenticidad es el activo más valioso frente a una competencia con webs genéricas o
+inexistentes.
+Sensaciones que debe transmitir la marca: calidez, cercanía de pueblo, frescura,
+emoción contenida (especialmente en la sección funeraria, con tono sobrio), y confianza
+artesanal.
+
+9. REQUISITOS TÉCNICOS
+Botón flotante de WhatsApp visible en todas las páginas (canal de pedido preferido en
+este sector).
+Formulario de contacto general y formulario de presupuesto específico para
+bodas/eventos.
+Mapa de Google integrado con la ubicación exacta (Camino Estación, 4, Cehegín) y
+enlace directo a “Cómo llegar”.
+Ficha de Google Business Profile creada/optimizada en paralelo a la web (categoría,
+fotos, horario, reseñas) — imprescindible, hoy no existe.
+Galería de producto con filtros por ocasión y precio.
+Pasarela de pago online (Stripe/Redsys/Bizum) si se quiere permitir compra directa,
+aunque en este sector local muchas ventas se cierran igualmente por WhatsApp/teléfono
+tras ver el catálogo.
+Diseño mobile-first: la mayoría de búsquedas locales (“floristería cerca de mí”) se hacen
+desde el móvil.
+Datos estructurados (Schema.org LocalBusiness/Florist) para mejorar la aparición en
+
+resultados locales de Google.
+Certificado SSL, política de privacidad y cookies conforme a RGPD/LOPD (obligatorio en
+España).
+Integración de reseñas de Google en la web.
+Opcional: chat en vivo o chatbot simple, newsletter, versión en inglés (por el turismo de la
+Vía Verde y “Maravilla Rural de España”).
+
+10. CONVERSIÓN Y MARKETING
+Estrategias para conseguir clientes desde la web
+SEO local agresivo desde el lanzamiento (ficha de Google optimizada + web + blog),
+aprovechando que ningún competidor local lo está haciendo bien hoy.
+Campañas de Google Ads de bajo presupuesto y alta intención en fechas clave: “flores a
+domicilio Cehegín”, “floristería bodas Cehegín”.
+Presencia activa y constante en Instagram/Facebook mostrando trabajo real (esto es
+coherente con que ya tienen Facebook activo).
+Alianzas locales con salones de boda, restaurantes y tanatorios de la zona para
+derivación de clientes.
+
+Lead magnets posibles
+Guía descargable: “Cómo elegir el ramo perfecto según la ocasión”.
+Descuento de bienvenida (ej. 10%) a cambio de email o número de WhatsApp.
+Calculadora orientativa de presupuesto de boda.
+
+Automatizaciones recomendadas
+Recordatorios automáticos antes de fechas clave (San Valentín, Día de la Madre,
+aniversarios guardados por el cliente) vía email o WhatsApp Business.
+Confirmación automática de pedido recibido.
+Encuesta breve de satisfacción tras la entrega.
+
+Captación de leads
+Formulario de presupuesto de boda/evento (lead de alto valor).
+
+Suscripción tipo “flor del mes” o ramo recurrente.
+
+Seguimiento comercial
+Un CRM sencillo (o incluso una hoja de cálculo bien estructurada al inicio) que etiquete
+clientes recurrentes, clientes de boda y clientes funerarios, para personalizar el
+seguimiento postventa y las campañas de fechas señaladas.
+
+11. ANÁLISIS DE RESEÑAS
+Confirmado: Florecerfloristas tiene 0 reseñas — su propia ficha de Facebook lo indica
+explícitamente (“Not yet rated”). No es una ausencia de datos por falta de indexación, es un
+negocio sin prueba social todavía, coherente con sus apenas semanas de actividad pública.
+El análisis siguiente se basa en el patrón observado en las reseñas reales de sus
+competidores directos en Cehegín, que es representativo de lo que los clientes del sector
+valoran y critican en esta localidad, y sirve para anticipar qué mensajes conviene reforzar
+desde el día uno:
+Qué valoran más los clientes (según reseñas reales de la competencia):
+Trato cercano y personal (“amables”, “te atienden muy bien”).
+Fidelidad entre lo pedido/mostrado y lo entregado.
+Rapidez en encargos urgentes y por teléfono/WhatsApp.
+Profesionalidad en bodas y eventos (mencionada explícitamente como un punto fuerte
+cuando sale bien).
+Qué critican (según reseñas reales de la competencia):
+Mal trato puntual o falta de empatía en algún momento de tensión (devoluciones,
+reclamaciones).
+Inconsistencia: la misma floristería recibe reseñas de 5 estrellas y de 1 estrella, señal de
+experiencia poco estandarizada.
+Gestión deficiente de quejas o garantías.
+Mensajes comerciales que debería destacar Florecerfloristas en su web (para
+diferenciarse precisamente de estos puntos débiles del sector):
+“Trato cercano y de confianza, en cada visita.”
+“Si algo no es como esperabas, lo solucionamos sin complicaciones.” (garantía de
+satisfacción explícita)
+
+“Fidelidad entre la foto y el resultado: cuidamos cada detalle.”
+“Atención rápida también en pedidos de última hora.”
+
+12. INFORMACIÓN FALTANTE — A PEDIR AL CLIENTE ANTES DE
+DISEÑAR
+Ya resuelto gracias a la captura de Facebook: teléfono (686 68 52 02), email de contacto
+(anarosi2010@gmail.com), nº de seguidores/posts de partida, y confirmación de que aún no
+hay reseñas ni ficha de Google. Sigue pendiente:
+Unificar el nombre exacto de la vía: el cliente indicó “Camino Estación” y la ficha de
+Facebook dice “Calle Estación, 4” — hay que confirmar la denominación oficial
+(catastro/Correos) para usar exactamente la misma en la web, en Google Business y en el
+footer (la consistencia NAP — Nombre, Dirección, Teléfono — es crítica para el SEO local).
+Nombre comercial exacto y, si existe, NIF/razón social para pie de página y aviso legal.
+Logotipo actual (si lo tienen) o si hay que crearlo desde cero.
+Nombre real de la propietaria/persona detrás del negocio (la dirección de email
+“anarosi2010” sugiere “Ana” + “Rosi” o similar — útil para personalizar el storytelling de
+“Sobre Nosotros”, pero hay que confirmarlo, no asumirlo).
+Fotografías adicionales del local, del equipo y de productos/encargos ya realizados (más
+allá de las que ya tienen en Facebook, que se pueden reutilizar como punto de partida).
+Fecha real de apertura del negocio físico (la página de Facebook es de finales de mayo,
+pero el local podría llevar más tiempo abierto sin presencia digital previa).
+Horario real de apertura (días y franjas).
+Especialización real: la bio dice “decoración floral” — ¿significa que se centran en
+eventos/decoración y bodas más que en venta diaria de ramo suelto, o es solo una
+etiqueta genérica de categoría de Facebook?
+¿Hacen entrega a domicilio? ¿En qué radio (solo Cehegín o también
+pedanías/Caravaca/Bullas)? ¿Tiene coste?
+¿Qué métodos de pago aceptan (efectivo, tarjeta, Bizum, transferencia)?
+¿Quieren venta online con pago integrado o prefieren cerrar pedidos por
+WhatsApp/Messenger/teléfono?
+Testimonios o nombres de clientes reales que puedan citarse (con permiso), ya que de
+
+momento no hay ninguno público.
+¿Tienen ya número de WhatsApp Business diferenciado del teléfono, o se usa el mismo
+686 68 52 02?
+Presupuesto aproximado disponible para marketing digital tras el lanzamiento de la web
+(Google Ads, gestión de redes).
+Objetivo principal de la web: ¿generar llamadas/WhatsApp, vender online, o ambas cosas
+por igual?
+¿Ofrecen también plantas, jardinería de exterior o mantenimiento de jardines, o el foco es
+exclusivamente decoración floral/ramos?
+Política de devoluciones/garantías que quieran comunicar.
+Certificaciones o formación profesional en floristería que quieran mencionar (aporta
+autoridad, especialmente sin reseñas todavía que la respalden).
+Idiomas en los que pueden atender (relevante por el turismo de la Vía Verde).
+
+13. BRIEFING FINAL PARA EL DISEÑADOR WEB
+Negocio: Florecerfloristas — floristería/decoración floral de proximidad en Calle/Camino
+Estación, 4, Cehegín (Murcia) 30430. Negocio en fase de lanzamiento (Facebook activo
+desde finales de mayo, 101 seguidores, 0 reseñas todavía).
+Contacto confirmado: Tel. 686 68 52 02 · Email anarosi2010@gmail.com · Messenger
+florecerfloristas.
+Posicionamiento: la floristería de confianza del pueblo, cercana y de trato personal,
+especializada en decoración floral (según su propia bio), con un relato de marca emocional
+ligado a la idea de “florecer” (vida, crecimiento, momentos importantes). Primera floristería
+de Cehegín con presencia digital profesional completa.
+Objetivo de negocio de la web: captar pedidos por WhatsApp/Messenger/teléfono (canal
+principal) y, opcionalmente, venta online; posicionar en Google para “floristería Cehegín” y
+términos relacionados, hoy dominados por intermediarios nacionales (Interflora, Vanityflor,
+FloresNuevas); construir desde cero la reputación y las reseñas que hoy no existen.
+Público objetivo: particulares de 30-65 años (mayoría mujeres) para regalo puntual; parejas
+de 25-40 años para bodas; familias en duelo de cualquier edad; pequeñas empresas locales;
+y, de forma secundaria, visitantes de la Vía Verde y turismo rural.
+Páginas necesarias: Inicio, Catálogo (Ramos / Plantas / Centros / Funerarias), Bodas y
+
+Eventos, Servicio funerario, Sobre Nosotros, Galería, Blog, FAQ, Contacto.
+Identidad visual: estilo cálido y artesanal con un toque romántico-elegante, coherente con
+las fotos reales ya existentes en su Facebook (la florista trabajando a mano); paleta verde
+sálvia, rosa empolvado/terracota y blanco crema; tipografía serif elegante + sans-serif limpia;
+fotografía 100% real, nunca stock genérico.
+Funcionalidades imprescindibles: botón de WhatsApp, formulario de contacto y de
+presupuesto de boda, mapa con la ubicación exacta (verificando antes el nombre correcto de
+la vía), ficha de Google Business creada y optimizada en paralelo (hoy no existe), diseño
+mobile-first, SEO local técnico (Schema LocalBusiness/Florist), espacio preparado para
+reseñas de Google (aún no hay ninguna que mostrar), aviso de cookies/RGPD.
+Funcionalidades deseables: pasarela de pago online, blog con calendario editorial (10
+artículos iniciales propuestos en la sección 7), lead magnet de bienvenida, recordatorios
+automáticos de fechas señaladas.
+Ventaja competitiva a explotar en todos los textos: ninguna otra floristería de Cehegín
+tiene hoy una web profesional ni una estrategia de contenidos — Florecerfloristas puede
+convertirse en la referencia digital de la categoría en el pueblo desde el primer mes, partiendo
+además de un material fotográfico real y auténtico ya disponible.
+Pendiente antes de poder cerrar copy y diseño definitivos: confirmar con el cliente todos
+los puntos listados en la sección 12 (nombre exacto de la vía, nombre de la propietaria, fecha
+real de apertura, especialización exacta, radio de entrega, métodos de pago y objetivo
+prioritario de la web).
+
+Fin del informe.
+
+
