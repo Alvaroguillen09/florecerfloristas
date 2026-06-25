@@ -3023,7 +3023,7 @@ h1, h2, h3, h4, h5, h6 {
   .funeral-steps-grid { grid-template-columns: 1fr 1fr; }
 
   .bodas-gallery-grid { grid-template-columns: 1fr 1fr; }
-  .bodas-gallery-grid > div:nth-child(2) { margin-top: 0; }
+  .bodas-gallery-grid > div:nth-child(2) { margin-top: 0 !important; }
 
   .about-header__grid > div:last-child { aspect-ratio: 16/9; }
 }
